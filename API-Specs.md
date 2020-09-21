@@ -10,7 +10,7 @@
 
 ## Register
 ### `POST` /api/register/
-### Response
+### Request
 ```json
 {
     "email": "이메일",
@@ -19,7 +19,7 @@
     "password": "비밀번호"
 }
 ```
-### Request
+### Response
 ```json
 {
     "success": true,

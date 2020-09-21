@@ -32,7 +32,7 @@
         "created_at": "생성일",
         "updated_at": "수정일",
         "last_login": "최근 로그인 날짜",
-        "is_superuser": false // 관리자 여부
+        "is_superuser": false
     }
 }
 ```

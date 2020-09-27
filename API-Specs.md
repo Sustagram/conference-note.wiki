@@ -39,4 +39,51 @@
 
 ## Login
 ### `POST` /api/login/
-- 작성 중
+### Request
+```json
+{
+    "email": "이메일",
+    "password": "비밀번호"
+}
+```
+### Response
+```json
+{
+    "success": true,
+    "message": null,
+    "data": {
+        "user": {
+            "user_id": "uuid",
+            "email": "이메일",
+            "realname": "실명",
+            "username": "닉네임",
+            "created_at": "생성일",
+            "updated_at": "수정일",
+            "last_login": "최근 로그인 날짜",
+            "is_superuser": false
+        },
+        "token": "JWT Token"
+    }
+}
+```
+
+## Me
+### `GET` /api/me/
+### Response
+```json
+{
+    "success": true,
+    "message": null,
+    "data": {
+        "user_id": "uuid",
+        "email": "이메일",
+        "realname": "실명",
+        "username": "닉네임",
+        "created_at": "생성일",
+        "updated_at": "수정일",
+        "last_login": "최근 로그인 날짜",
+        "is_superuser": false
+    }
+}
+```
+
